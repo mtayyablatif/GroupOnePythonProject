@@ -8,6 +8,9 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 export default defineConfig(() => {
   return {
+    // GitHub Pages serves project sites below /<repository>/.
+    // Relative asset URLs work on both local and Pages hosts.
+    base: './',
     plugins: [
       tailwindcss(),
       {

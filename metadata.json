@@ -1,0 +1,6 @@
+{
+  "name": "Financial Statement Analyzer",
+  "description": "Upload Income Statement, Balance Sheet, and Cash Flow images to extract figures, verify data, calculate financial ratios, inspect charts, and query results with a rule-based chatbot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
